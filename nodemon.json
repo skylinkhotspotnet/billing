@@ -1,0 +1,6 @@
+{
+  "watch": ["*.js", "handlers", "services", "routes", "utils", "config.js"],
+  "ignore": ["sessions/", "node_modules/", "*.log"],
+  "ext": "js,json",
+  "delay": 1000
+}
